@@ -11,6 +11,6 @@
     "SongDetailsCache": "^1.4.0",
     "SiraUtil": "^3.2.1",
     "SongCore": "^3.15.3",
-    "HttpSiraStatus": "^14.0.0"
+    "HttpSiraStatus": ">=14.0.0"
   }
 }
