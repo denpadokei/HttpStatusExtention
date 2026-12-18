@@ -28,7 +28,7 @@ HttpSiraStatus は denpadokei 版を使用してください。他作者の Beat
 
 1. Beat Saber を 1.47.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
 2. BSIPA と上記の依存 MOD をインストールする
-3. [Releases](https://github.com/denpadokei/HttpStatusExtention/releases) から `HttpStatusExtention-11.0.2-bs1.47.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
+3. [Releases](https://github.com/denpadokei/HttpStatusExtention/releases) から `HttpStatusExtention-12.0.0-bs1.47.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
 
 ## 使い方
 
