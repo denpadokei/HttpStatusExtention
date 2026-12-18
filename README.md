@@ -19,16 +19,16 @@ HttpSiraStatus が送信するステータスに、ランク譜面の情報と�
 
 | 項目 | 内容 |
 | --- | --- |
-| Beat Saber | 1.40.8 |
-| 依存 MOD | BSIPA ^4.3.6 / SongDetailsCache ^1.4.0 / SiraUtil ^3.2.1 / SongCore ^3.15.3 / HttpSiraStatus ^14.0.0 |
+| Beat Saber | 1.47.0 |
+| 依存 MOD | BSIPA ^4.3.8 / SongDetailsCache ^1.4.0 / SiraUtil ^3.5.1 / SongCore ^3.17.0 / HttpSiraStatus >=14.0.0 |
 
 HttpSiraStatus は denpadokei 版を使用してください。他作者の BeatSaberHTTPStatus では追加情報を受け取れません。
 
 ## インストール
 
-1. Beat Saber を 1.40.8 に合わせる (BSManager などのバージョン管理ツールを推奨)
+1. Beat Saber を 1.47.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
 2. BSIPA と上記の依存 MOD をインストールする
-3. [Releases](https://github.com/denpadokei/HttpStatusExtention/releases) から `HttpStatusExtention-11.0.1-bs1.40.8.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
+3. [Releases](https://github.com/denpadokei/HttpStatusExtention/releases) から `HttpStatusExtention-11.0.2-bs1.47.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
 
 ## 使い方
 

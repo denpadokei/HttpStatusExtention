@@ -7,10 +7,10 @@
   "description": "",
   "gameVersion": "1.47.0",
   "dependsOn": {
-    "BSIPA": "^4.3.6",
+    "BSIPA": "^4.3.8",
     "SongDetailsCache": "^1.4.0",
-    "SiraUtil": "^3.2.1",
-    "SongCore": "^3.15.3",
+    "SiraUtil": "^3.5.1",
+    "SongCore": "^3.17.0",
     "HttpSiraStatus": ">=14.0.0"
   }
 }
