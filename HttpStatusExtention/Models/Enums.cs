@@ -20,7 +20,9 @@ namespace HttpStatusExtention.Models
         [Description("360Degree")]
         Degree360,
         [Description("Lawless")]
-        Lawless
+        Lawless,
+        [Description("Legacy")]
+        Legacy
     }
 
     public enum BeatMapDifficulty

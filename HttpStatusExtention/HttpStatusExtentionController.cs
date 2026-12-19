@@ -85,7 +85,7 @@ namespace HttpStatusExtention
             this._relativeScoreAndImmediateRankCounter.relativeScoreOrImmediateRankDidChangeEvent += this.RelativeScoreAndImmediateRankCounter_relativeScoreOrImmediateRankDidChangeEvent;
             var beatmapLevel = this._gameplayCoreSceneSetupData.beatmapLevel;
             var beatmapKey = this._gameplayCoreSceneSetupData.beatmapKey;
-            var key = beatmapKey.beatmapCharacteristic.serializedName;
+            var key = beatmapKey.characteristic.SerializedName();
             //this._gameplayCoreSceneSetupData.difficultyBeatmap.parentDifficultyBeatmapSet.beatmapCharacteristic.serializedName;
             this._currentBeatmapCharacteristics = Enum.GetValues(typeof(BeatDataCharacteristics)).OfType<BeatDataCharacteristics>().FirstOrDefault(x => x.GetDescription() == key);
             this._currentBeatmapDifficulty = beatmapKey.difficulty;
